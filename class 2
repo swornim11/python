@@ -1,0 +1,619 @@
+{
+  "nbformat": 4,
+  "nbformat_minor": 0,
+  "metadata": {
+    "colab": {
+      "provenance": [],
+      "authorship_tag": "ABX9TyMLoLN9MY7w7sFa+aFPdqbo",
+      "include_colab_link": true
+    },
+    "kernelspec": {
+      "name": "python3",
+      "display_name": "Python 3"
+    },
+    "language_info": {
+      "name": "python"
+    }
+  },
+  "cells": [
+    {
+      "cell_type": "markdown",
+      "metadata": {
+        "id": "view-in-github",
+        "colab_type": "text"
+      },
+      "source": [
+        "<a href=\"https://colab.research.google.com/github/swornim11/python/blob/main/class%202\" target=\"_parent\"><img src=\"https://colab.research.google.com/assets/colab-badge.svg\" alt=\"Open In Colab\"/></a>"
+      ]
+    },
+    {
+      "cell_type": "code",
+      "execution_count": 2,
+      "metadata": {
+        "id": "GDaGjCFOBBis"
+      },
+      "outputs": [],
+      "source": [
+        "#def function_name(argument):\n",
+        "#statement 1\n",
+        "#statement 2\n",
+        "#function body\n",
+        "#return"
+      ]
+    },
+    {
+      "cell_type": "code",
+      "source": [
+        "def even_odd(num):\n",
+        "  if num %2 == 0:\n",
+        "    print(\"even\")\n",
+        "  else:\n",
+        "      print(\"odd\")\n",
+        "\n",
+        ""
+      ],
+      "metadata": {
+        "id": "wjBfnwSeBIAq"
+      },
+      "execution_count": 15,
+      "outputs": []
+    },
+    {
+      "cell_type": "code",
+      "source": [
+        "var= int(input(\"enter a number:\"))\n",
+        "even_odd(var)"
+      ],
+      "metadata": {
+        "colab": {
+          "base_uri": "https://localhost:8080/"
+        },
+        "id": "xNs1mvC6BrtE",
+        "outputId": "1b39b927-1d9a-43e9-bf65-b738d941e3fb"
+      },
+      "execution_count": 17,
+      "outputs": [
+        {
+          "output_type": "stream",
+          "name": "stdout",
+          "text": [
+            "enter a number:98\n",
+            "even\n"
+          ]
+        }
+      ]
+    },
+    {
+      "cell_type": "code",
+      "source": [
+        "\n",
+        "def calculator(x, y):\n",
+        "    print(\"1. Add\")\n",
+        "    print(\"2. Subtract\")\n",
+        "    print(\"3. Multiply\")\n",
+        "    print(\"4. Division\")\n",
+        "\n",
+        "    choice = int(input(\"Enter your choice: \"))\n",
+        "\n",
+        "    if choice == 1:\n",
+        "        print(\"Addition:\", x + y)\n",
+        "    elif choice == 2:\n",
+        "        print(\"Subtraction:\", x - y)\n",
+        "    elif choice == 3:\n",
+        "        print(\"Multiplication:\", x * y)\n",
+        "    elif choice == 4:\n",
+        "        if y != 0:\n",
+        "            print(\"Division:\", x / y)\n",
+        "        else:\n",
+        "            print(\"Cannot divide by zero\")\n",
+        "    else:\n",
+        "        print(\"Invalid input\")\n",
+        "\n",
+        "\n",
+        "num1 = float(input(\"Enter first number: \"))\n",
+        "num2 = float(input(\"Enter second number: \"))\n",
+        "\n",
+        "calculator(num1, num2)\n"
+      ],
+      "metadata": {
+        "colab": {
+          "base_uri": "https://localhost:8080/"
+        },
+        "id": "SRx4vG_GB-Jx",
+        "outputId": "d6e1513f-7bb3-4f9f-a06c-99717880c023"
+      },
+      "execution_count": 30,
+      "outputs": [
+        {
+          "output_type": "stream",
+          "name": "stdout",
+          "text": [
+            "Enter first number: 2\n",
+            "Enter second number: 3\n",
+            "1. Add\n",
+            "2. Subtract\n",
+            "3. Multiply\n",
+            "4. Division\n",
+            "Enter your choice: 1\n",
+            "Addition: 5.0\n"
+          ]
+        }
+      ]
+    },
+    {
+      "cell_type": "markdown",
+      "source": [
+        "## Handling the issue for variable length argument,"
+      ],
+      "metadata": {
+        "id": "XKrP3glQE1Wa"
+      }
+    },
+    {
+      "cell_type": "code",
+      "source": [
+        "def print_number(number):\n",
+        "  for num in number:\n",
+        "    print(f\"here the number:{num}\")\n",
+        "\n",
+        "num = [1,2,3]\n",
+        "print_number(num)"
+      ],
+      "metadata": {
+        "colab": {
+          "base_uri": "https://localhost:8080/"
+        },
+        "id": "Cr8zPHlWFBJS",
+        "outputId": "25c4a0f3-9dc0-412c-e608-f619c7c52e25"
+      },
+      "execution_count": 34,
+      "outputs": [
+        {
+          "output_type": "stream",
+          "name": "stdout",
+          "text": [
+            "here the number:1\n",
+            "here the number:2\n",
+            "here the number:3\n"
+          ]
+        }
+      ]
+    },
+    {
+      "cell_type": "code",
+      "source": [
+        "## args and kwargs\n",
+        "\n",
+        "#example of *args\n",
+        "def print_number(*number):\n",
+        "  print(number)\n",
+        "print_number(1,2,3,'num')"
+      ],
+      "metadata": {
+        "colab": {
+          "base_uri": "https://localhost:8080/"
+        },
+        "id": "XUlXYLEnFToQ",
+        "outputId": "ccbdf9da-f6dc-42af-8815-71988bdd449d"
+      },
+      "execution_count": 39,
+      "outputs": [
+        {
+          "output_type": "stream",
+          "name": "stdout",
+          "text": [
+            "(1, 2, 3, 'num')\n"
+          ]
+        }
+      ]
+    },
+    {
+      "cell_type": "code",
+      "source": [
+        "#addition using args\n",
+        "def addition(*args):\n",
+        "    total = 0\n",
+        "    for num in args:\n",
+        "        total += num\n",
+        "    print(\"Addition:\", total) #return total\n",
+        "addition(1, 2)\n",
+        "addition(10, 20, 30)\n",
+        "addition(10, 30, 40, 50)\n"
+      ],
+      "metadata": {
+        "colab": {
+          "base_uri": "https://localhost:8080/"
+        },
+        "id": "wEJ8DMS6GXP0",
+        "outputId": "8d9beebb-33af-4bf0-c68a-9e3470bbf596"
+      },
+      "execution_count": 50,
+      "outputs": [
+        {
+          "output_type": "stream",
+          "name": "stdout",
+          "text": [
+            "Addition: 3\n",
+            "Addition: 60\n",
+            "Addition: 130\n"
+          ]
+        }
+      ]
+    },
+    {
+      "cell_type": "code",
+      "source": [
+        "#handling key val pairs using **kwargs\n",
+        "\n",
+        "def details(**info):\n",
+        "  print(info)"
+      ],
+      "metadata": {
+        "id": "cgV3T20iGdVX"
+      },
+      "execution_count": 51,
+      "outputs": []
+    },
+    {
+      "cell_type": "code",
+      "source": [
+        "details(name=\"swornim\", address=\"khokana\")"
+      ],
+      "metadata": {
+        "colab": {
+          "base_uri": "https://localhost:8080/"
+        },
+        "id": "TjThJPjzItyz",
+        "outputId": "51f89f2c-8093-4265-a9f7-539ed7b2a749"
+      },
+      "execution_count": 52,
+      "outputs": [
+        {
+          "output_type": "stream",
+          "name": "stdout",
+          "text": [
+            "{'name': 'swornim', 'address': 'khokana'}\n"
+          ]
+        }
+      ]
+    },
+    {
+      "cell_type": "markdown",
+      "source": [
+        "when to use *args and **kwargs\n",
+        "\n",
+        "\n",
+        "*  if you need to handle multiple length argument with rh esame function, just use *args\n",
+        "*  for handling details (key,val) pairs, use kwargs\n",
+        "\n"
+      ],
+      "metadata": {
+        "id": "5HKWnDRbJFuq"
+      }
+    },
+    {
+      "cell_type": "code",
+      "source": [
+        "def order_pizza(size, *toppings, **details):\n",
+        "  print(f\"size: {size}\")\n",
+        "  print(f\"toppings: {toppings}\")\n",
+        "  print(f\"details: {details}\")"
+      ],
+      "metadata": {
+        "id": "Y4d_SxBOJi2Z"
+      },
+      "execution_count": 54,
+      "outputs": []
+    },
+    {
+      "cell_type": "code",
+      "source": [
+        "order_pizza(\"large\",\"perperoni\",\"mushroom\",\"cheese\", address=\"khokana\", name=\"swornim\")"
+      ],
+      "metadata": {
+        "colab": {
+          "base_uri": "https://localhost:8080/"
+        },
+        "id": "sBLPsI9CJpJ1",
+        "outputId": "a481780d-415d-41f6-cfb7-8257a9bb35ef"
+      },
+      "execution_count": 56,
+      "outputs": [
+        {
+          "output_type": "stream",
+          "name": "stdout",
+          "text": [
+            "size: large\n",
+            "toppings: ('perperoni', 'mushroom', 'cheese')\n",
+            "details: {'address': 'khokana', 'name': 'swornim'}\n"
+          ]
+        }
+      ]
+    },
+    {
+      "cell_type": "code",
+      "source": [
+        "#args returns tuple\n",
+        "## kwags return dict"
+      ],
+      "metadata": {
+        "id": "DwqEKqzlLAA1"
+      },
+      "execution_count": null,
+      "outputs": []
+    },
+    {
+      "cell_type": "markdown",
+      "source": [
+        "wap to find the largest number from a list\n",
+        "take list from the user:\n",
+        "input:[5,10,15,16,18,22]\n",
+        "ouput: 22\n",
+        "1.use max() function\n",
+        "2. without using max()function"
+      ],
+      "metadata": {
+        "id": "u5v6xsLcKiru"
+      }
+    },
+    {
+      "cell_type": "code",
+      "source": [
+        "largest=[5,10,15,16,18,22]\n",
+        "print(max(largest))"
+      ],
+      "metadata": {
+        "colab": {
+          "base_uri": "https://localhost:8080/"
+        },
+        "id": "WaafGiWUKNhN",
+        "outputId": "4162e4c9-f9e5-4e86-bb25-27fea2e29c7d"
+      },
+      "execution_count": 61,
+      "outputs": [
+        {
+          "output_type": "stream",
+          "name": "stdout",
+          "text": [
+            "22\n"
+          ]
+        }
+      ]
+    },
+    {
+      "cell_type": "code",
+      "source": [
+        "#without using max()\n",
+        "largest = [5, 10, 15, 16, 18, 22]\n",
+        "\n",
+        "i = largest[0]\n",
+        "\n",
+        "for n in largest:\n",
+        "    if n > i:\n",
+        "        i = n\n",
+        "\n",
+        "print(\"The largest number is:\", i)"
+      ],
+      "metadata": {
+        "colab": {
+          "base_uri": "https://localhost:8080/"
+        },
+        "id": "rkDvK0_kKUI7",
+        "outputId": "56956fd4-b289-4415-fc14-8b780b761a31"
+      },
+      "execution_count": 67,
+      "outputs": [
+        {
+          "output_type": "stream",
+          "name": "stdout",
+          "text": [
+            "The largest number is: 22\n"
+          ]
+        }
+      ]
+    },
+    {
+      "cell_type": "markdown",
+      "source": [
+        "#important\n",
+        "lambda function in python\n",
+        "\n",
+        "\n",
+        "*   a single line function that can take any numbers of arguments, but can only have a one expression\n",
+        "\n"
+      ],
+      "metadata": {
+        "id": "MO2c39xTMhy4"
+      }
+    },
+    {
+      "cell_type": "code",
+      "source": [
+        "form ast import expression\n",
+        "# syntax of lambda function\n",
+        "\n",
+        "#lambda argument: expression"
+      ],
+      "metadata": {
+        "colab": {
+          "base_uri": "https://localhost:8080/",
+          "height": 106
+        },
+        "id": "mdk9BF15Mgo_",
+        "outputId": "ab680fbe-ba0c-4664-b0eb-65ca7ce4d5f0"
+      },
+      "execution_count": 68,
+      "outputs": [
+        {
+          "output_type": "error",
+          "ename": "SyntaxError",
+          "evalue": "invalid syntax (3050497053.py, line 1)",
+          "traceback": [
+            "\u001b[0;36m  File \u001b[0;32m\"/tmp/ipykernel_6489/3050497053.py\"\u001b[0;36m, line \u001b[0;32m1\u001b[0m\n\u001b[0;31m    form ast import expression\u001b[0m\n\u001b[0m         ^\u001b[0m\n\u001b[0;31mSyntaxError\u001b[0m\u001b[0;31m:\u001b[0m invalid syntax\n"
+          ]
+        }
+      ]
+    },
+    {
+      "cell_type": "code",
+      "source": [
+        "#example\n",
+        "# add 10 to a variable x uing lambda function\n",
+        "\n",
+        "x=lambda a: a+10"
+      ],
+      "metadata": {
+        "id": "sHtwDQcdM7Rw"
+      },
+      "execution_count": 69,
+      "outputs": []
+    },
+    {
+      "cell_type": "code",
+      "source": [
+        "x(20)  #result= 20+10=30"
+      ],
+      "metadata": {
+        "colab": {
+          "base_uri": "https://localhost:8080/"
+        },
+        "id": "x0obX4k3NHMH",
+        "outputId": "e0833bfe-0bfc-44ba-922c-c0f21b884c7d"
+      },
+      "execution_count": 71,
+      "outputs": [
+        {
+          "output_type": "execute_result",
+          "data": {
+            "text/plain": [
+              "30"
+            ]
+          },
+          "metadata": {},
+          "execution_count": 71
+        }
+      ]
+    },
+    {
+      "cell_type": "code",
+      "source": [
+        "x= lambda a, b: a * b\n",
+        "x(4,6)\n"
+      ],
+      "metadata": {
+        "colab": {
+          "base_uri": "https://localhost:8080/"
+        },
+        "id": "CT7KbUQQNJot",
+        "outputId": "1ab04bf7-c2f9-4556-e5bc-f35e9d8a3f18"
+      },
+      "execution_count": 72,
+      "outputs": [
+        {
+          "output_type": "execute_result",
+          "data": {
+            "text/plain": [
+              "24"
+            ]
+          },
+          "metadata": {},
+          "execution_count": 72
+        }
+      ]
+    },
+    {
+      "cell_type": "markdown",
+      "source": [
+        "lambda function with build in fucntion\n",
+        "\n",
+        "\n",
+        "*   map()\n",
+        "*   filter()\n",
+        "*   sorted()\n",
+        "\n"
+      ],
+      "metadata": {
+        "id": "e0rFSB_DNl-C"
+      }
+    },
+    {
+      "cell_type": "code",
+      "source": [
+        "#example of map()\n",
+        "# map() function applies a function a every item in a iterable\n",
+        "numbers=[2,3,4,5,6]\n",
+        "print(list(map(lambda x: x ** 2, numbers)))"
+      ],
+      "metadata": {
+        "colab": {
+          "base_uri": "https://localhost:8080/"
+        },
+        "id": "gkv7Q2G9Nvuu",
+        "outputId": "b6e09597-7bdd-4205-881f-44dce55e59e2"
+      },
+      "execution_count": 76,
+      "outputs": [
+        {
+          "output_type": "stream",
+          "name": "stdout",
+          "text": [
+            "[4, 9, 16, 25, 36]\n"
+          ]
+        }
+      ]
+    },
+    {
+      "cell_type": "code",
+      "source": [
+        "# example of filter() function\n",
+        "# it creates a list of items for which a function returns true\n",
+        "\n",
+        "numbers = [1,2,3,4,5]\n",
+        "print(list(filter(lambda x: x % 2== 0, numbers)))"
+      ],
+      "metadata": {
+        "colab": {
+          "base_uri": "https://localhost:8080/"
+        },
+        "id": "g60uVHYON4vn",
+        "outputId": "e5b4ce84-a6c4-47a8-f494-7da3c3a98678"
+      },
+      "execution_count": 79,
+      "outputs": [
+        {
+          "output_type": "stream",
+          "name": "stdout",
+          "text": [
+            "[2, 4]\n"
+          ]
+        }
+      ]
+    },
+    {
+      "cell_type": "code",
+      "source": [
+        "# sorted function()\n",
+        "\n",
+        "students = [(\"bob\",18),(\"alice\",25),(\"charlie\",22)]\n",
+        "print(sorted(students, key= lambda x: x[0]))"
+      ],
+      "metadata": {
+        "colab": {
+          "base_uri": "https://localhost:8080/"
+        },
+        "id": "BEtHhOOuPYl4",
+        "outputId": "b5bd3fc8-bd0e-4ad3-a82b-5e1ba854de52"
+      },
+      "execution_count": 83,
+      "outputs": [
+        {
+          "output_type": "stream",
+          "name": "stdout",
+          "text": [
+            "[('alice', 25), ('bob', 18), ('charlie', 22)]\n"
+          ]
+        }
+      ]
+    }
+  ]
+}
